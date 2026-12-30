@@ -1,5 +1,5 @@
 {% set name = "stellarphot" %}
-{% set version = "2.1.1" %}
+{% set version = "2.2.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/stellarphot-{{ version }}.tar.gz
-  sha256: feaaf70557c1bf0f57f4689928b180b2e161b3159dab53416532355ed32cfc63
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/stellarphot-{{ version }}.tar.gz
+  sha256: a85af77704673cd47d6e2aee0fa49863c63c80781be5acc37cfab2e2032f719f
 
 build:
   number: 0
